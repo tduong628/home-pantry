@@ -1,0 +1,110 @@
+// Home Pantry — bilingual UI strings (EN/VI). Real-time toggle; no reload.
+// Vietnamese uses warm household phrasing with "mình" per John's voice rule.
+window.I18N = {
+  en: {
+    appTitle: "Pantry",
+    appSub: "Home Pantry",
+    homeHeading: "What do we need?",
+    homeSub: "Tap a category to add something to reorder.",
+    langLabel: "Language",
+    soundOn: "Sound on",
+    soundOff: "Muted",
+    viewList: "View list",
+    // add sheet
+    addTo: "Add to",
+    item: "Item",
+    searchPlaceholder: "Search or type an item…",
+    suggestions: "Common items",
+    qtyNote: "Quantity & note",
+    notePlaceholder: "note (optional)",
+    urgency: "Urgency",
+    urgent: "Urgent",
+    normal: "Normal",
+    low: "Low",
+    addPhoto: "Add photo (optional)",
+    photoAdded: "Photo added",
+    removePhoto: "Remove photo",
+    addToList: "Add to list",
+    adding: "Adding…",
+    cancel: "Cancel",
+    // success
+    added: "Added!",
+    addAnother: "Add another",
+    goToList: "View list",
+    // list
+    listHeading: "Shopping list",
+    items: "items",
+    item1: "item",
+    empty: "Pantry's stocked!",
+    emptySub: "Tap a category to add something you need.",
+    browse: "Browse categories",
+    gotIt: "Got it",
+    gotToday: "Got it today",
+    undo: "Undo",
+    back: "Back",
+    // storage tags
+    pantry: "Pantry",
+    fridge: "Fridge",
+    freezer: "Freezer",
+    counter: "Counter",
+    // misc
+    localNote: "Saved on this device",
+    errorSave: "Couldn't save — try again",
+    loading: "Loading…",
+  },
+  vi: {
+    appTitle: "Nhà Bếp",
+    appSub: "Tủ Bếp Nhà Mình",
+    homeHeading: "Mình cần mua gì?",
+    homeSub: "Chạm vào một nhóm để thêm món cần mua lại.",
+    langLabel: "Ngôn ngữ",
+    soundOn: "Bật âm thanh",
+    soundOff: "Tắt tiếng",
+    viewList: "Xem danh sách",
+    addTo: "Thêm vào",
+    item: "Món",
+    searchPlaceholder: "Tìm hoặc gõ tên món…",
+    suggestions: "Món thường mua",
+    qtyNote: "Số lượng & ghi chú",
+    notePlaceholder: "ghi chú (không bắt buộc)",
+    urgency: "Mức độ cần",
+    urgent: "Khẩn",
+    normal: "Thường",
+    low: "Thong thả",
+    addPhoto: "Thêm hình (không bắt buộc)",
+    photoAdded: "Đã thêm hình",
+    removePhoto: "Xóa hình",
+    addToList: "Thêm vào danh sách",
+    adding: "Đang thêm…",
+    cancel: "Hủy",
+    added: "Đã thêm!",
+    addAnother: "Thêm món khác",
+    goToList: "Xem danh sách",
+    listHeading: "Danh sách mua",
+    items: "món",
+    item1: "món",
+    empty: "Tủ bếp đầy đủ!",
+    emptySub: "Chạm vào một nhóm để thêm món cần mua.",
+    browse: "Xem các nhóm",
+    gotIt: "Đã mua",
+    gotToday: "Đã mua hôm nay",
+    undo: "Hoàn tác",
+    back: "Quay lại",
+    pantry: "Tủ khô",
+    fridge: "Tủ lạnh",
+    freezer: "Tủ đông",
+    counter: "Ngoài bếp",
+    localNote: "Đã lưu trên máy này",
+    errorSave: "Chưa lưu được — thử lại nhé",
+    loading: "Đang tải…",
+  }
+};
+
+// Strip Vietnamese tones for diacritic-insensitive search ("tom" matches "tôm").
+window.stripTones = function (s) {
+  return (s || "")
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/đ/g, "d").replace(/Đ/g, "D")
+    .toLowerCase();
+};

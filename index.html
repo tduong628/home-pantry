@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF4EA" />
+  <title>Nhà Bếp · Home Pantry</title>
+  <meta name="description" content="Home pantry reorder — snap what's low, keep the kitchen stocked. Bilingual EN/VI." />
+
+  <link rel="icon" href="assets/app-icon.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- React 18 + Framer Motion + Babel (UMD, no build step) -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+  <!-- Babel 7 (classic JSX runtime → React.createElement; v8 defaults to ESM imports that break plain scripts) -->
+  <script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+
+  <!-- App data + engines (plain scripts, load before the Babel app) -->
+  <script src="config.js"></script>
+  <script src="catalog.js"></script>
+  <script src="i18n.js"></script>
+  <script src="sound.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- Initial splash (removed by React once mounted) -->
+  <div id="boot-splash" aria-hidden="true">
+    <div class="boot-bowl">🍚</div>
+    <div class="boot-title">Nhà Bếp · Pantry</div>
+    <div class="boot-dots"><span></span><span></span><span></span></div>
+  </div>
+
+  <script type="text/babel" data-presets="react" src="app.jsx"></script>
+</body>
+</html>

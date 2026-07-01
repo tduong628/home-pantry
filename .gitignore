@@ -1,0 +1,13 @@
+# macOS AppleDouble
+._*
+.DS_Store
+
+# Planning / working docs (not part of the shipped site)
+BUILD_PLAN.md
+pantry_catalog.md
+
+# Large source PNGs — the web-optimized .jpg / app-icon.png are what ship
+assets/hero.png
+assets/empty-state.png
+assets/success.png
+assets/app-icon-512.png
